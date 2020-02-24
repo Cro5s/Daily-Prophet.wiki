@@ -52,7 +52,7 @@
 * index on `follower_id`
 * `user_id` and `follower_id` references `users`
 
-## **Claps**
+## **HousePoints**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
