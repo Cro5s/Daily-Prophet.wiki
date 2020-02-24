@@ -3,4 +3,4 @@ Welcome to the Daily-Prophet wiki!
 # Daily Prophet Design Documents
 Daily Prophet Live
 * MVP List
-* Database Schema
+* [Database Schema](https://github.com/Cro5s/Daily-Prophet/wiki/Database-Schema)
