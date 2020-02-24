@@ -1,4 +1,4 @@
-Users
+## **Users**
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,8 +9,19 @@ Users
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-Stories
+## **Stories**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed, unique      |
+| body        | string    | not null                       |
+| image       | string    |                                |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* index on `author_id`
+* `author_id` references `users`
