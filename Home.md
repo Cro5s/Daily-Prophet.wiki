@@ -1,4 +1,4 @@
-Welcome to the Daily-Prophet wiki!
+Welcome to the Daily Prophet wiki!
 
 # Daily Prophet Design Documents
 Daily Prophet Live
