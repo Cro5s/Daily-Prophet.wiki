@@ -1,7 +1,7 @@
-## **Users**
+## **`users`**
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
+| `id`            | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | name            | string    | not null                  |
 | email           | string    | not null, indexed, unique |
