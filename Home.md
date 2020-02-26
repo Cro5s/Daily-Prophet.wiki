@@ -1,6 +1,6 @@
 Welcome to the Daily Prophet wiki! 
 
-Daily Prophet was built using Ruby on Rails/React alongside Javascript.
+Daily Prophet was built using Ruby on Rails/React/Redux with Javascript, HTML, CSS.
 
 # Daily Prophet Design Documents
 [Daily Prophet Live](https://github.com/Cro5s/Daily-Prophet/wiki/Database-Schema)
