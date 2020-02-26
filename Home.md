@@ -1,4 +1,5 @@
 Welcome to the Daily Prophet wiki! 
+
 Daily Prophet was built using Ruby on Rails/React alongside Javascript.
 
 # Daily Prophet Design Documents
