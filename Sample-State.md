@@ -6,7 +6,9 @@
       1: {
         id: 1,
         name: "Harry Potter",
-        username: "TheHP"
+        username: "TheHP",
+        storyIds: [],
+        responseIds: [7]
       },
       2: {
         id: 2,
@@ -16,7 +18,9 @@
       8: {
         id: 8,
         name: "Serverus Snape",
-        username: "HalfBloodPrince"
+        username: "HalfBloodPrince",
+        storyIds: [18],
+        responseIds: []
       },
       5: {
         id: 5,
