@@ -7,4 +7,4 @@ Daily Prophet was built using Ruby on Rails/React/Redux with Javascript, HTML, C
 * [MVP List](https://github.com/Cro5s/Daily-Prophet/wiki/MVP-List)
 * [Database Schema](https://github.com/Cro5s/Daily-Prophet/wiki/Database-Schema)
 * [Sample State](https://github.com/Cro5s/Daily-Prophet/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/Cro5s/Daily-Prophet/wiki/Frontend-Routes)
+* [Frontend Routes and Components](https://github.com/Cro5s/Daily-Prophet/wiki/Frontend-Routes-and-Components)
