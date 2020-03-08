@@ -103,8 +103,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    storyForm: ["Story body cannot be blank", "Title cannot be blank"],
+    session: ["Incorrect username/password combination"],
+    story: ["Story body cannot be blank", "Title cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
