@@ -13,9 +13,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/feed` (Logged In)
   * `StoryIndex`
     * `StoryIndexItem`
-* `/login` (Login Form)
+* `/` (Login Modal Form)
   * `SessionForm`
-* `/signup` (Sign Up Form)
+* `/` (Sign Up Modal Form)
   * `SessionForm`
 * `/users/:userId` (User Profile Page with authored stories, and a tab for clapped stories)
   * `ProfileComponent`
