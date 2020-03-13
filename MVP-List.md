@@ -1,4 +1,4 @@
-Daily Prophet, a Medium clone, is an online platform where wizards and witches can publicly post stories, which are informative guides, or opinions on different topics that they want to share. Users can respond to stories and also give claps to stories.  
+Daily Prophet, a Medium clone, is an online platform where users can publicly post stories, which are informative guides, or opinions on different topics that they want to share. Users can respond to stories and also give claps to stories.  
 
 ### 1. Hosting on Heroku (03/02/2020)
 
